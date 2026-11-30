@@ -45,6 +45,7 @@ RUN apk update && apk add --no-cache \
     "iperf3-doc=3.20-r0" \
     "iperf3=3.20-r0" \
     "iproute2-doc=7.0.0-r0" \
+    "iproute2-ss=7.0.0-r0" \
     "iproute2=7.0.0-r0" \
     "iputils-doc=20250605-r2" \
     "iputils=20250605-r2" \
