@@ -51,8 +51,8 @@ RUN apk update && apk add --no-cache \
     "iputils=20250605-r2" \
     "jq-doc=1.8.2-r0" \
     "jq=1.8.2-r0" \
-    "less-doc=702-r0" \
-    "less=702-r0" \
+    "less-doc=710-r0" \
+    "less=710-r0" \
     "man-db-doc=2.13.3-r0" \
     "man-db=2.13.3-r0" \
     "man-pages=6.18-r0" \
