@@ -6,6 +6,3 @@ bindkey $'\e[1~' beginning-of-line
 bindkey $'\e[4~' end-of-line
 
 autoload -Uz compinit && compinit
-if command -v crictl >/dev/null 2>&1; then
-    eval "$(register-python-argcomplete --shell zsh coenter)"
-fi

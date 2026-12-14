@@ -231,6 +231,25 @@ def parse_args() -> argparse.Namespace:
         level = logging.DEBUG
     logging.basicConfig(level=level, format='%(levelname)s: %(message)s')
 
+    if "completion" in argv:
+        parser.add_argument("action", help="The completion action to perform")
+        parser.add_argument("shell", help="The shell type for which to generate completion using register-python-argcomplete")
+        try:
+            args = parser.parse_args()
+            if args.action == "completion":
+                check_dependency("register-python-argcomplete")
+                os.execvp(
+                    "register-python-argcomplete",
+                    ["register-python-argcomplete", "--shell", args.shell, "coenter"],
+                )
+                sys.exit(0)
+        except argparse.ArgumentError:
+            pass
+        finally:
+            parser.remove_argument("action")
+            parser.remove_argument("shell")
+    # end completion handling
+
     if args.container_runtime is None:
         logging.debug("Autodetecting container runtime...")
         if which("crictl") is not None:
