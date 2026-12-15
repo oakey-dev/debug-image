@@ -28,8 +28,8 @@ RUN apk update && apk add --no-cache \
     "btop=1.4.8-r0" \
     "ca-certificates-doc=20261020-r0" \
     "ca-certificates=20261020-r0" \
-    "curl-doc=8.23.0-r0" \
-    "curl=8.23.0-r0" \
+    "curl-doc=8.24.0-r0" \
+    "curl=8.24.0-r0" \
     "ethtool-doc=7.2-r0" \
     "ethtool=7.2-r0" \
     "grml-zsh-config-doc=0.20.2-r0" \
