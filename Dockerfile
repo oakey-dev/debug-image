@@ -58,9 +58,9 @@ RUN apk update && apk add --no-cache \
     "man-pages=6.18-r0" \
     "mtr-doc=0.96-r3" \
     "mtr=0.96-r3" \
-    "vim-common=9.2.1352-r1" \
-    "vim-doc=9.2.1352-r1" \
-    "vim=9.2.1352-r1" \
+    "vim-common=9.2.1547-r0" \
+    "vim-doc=9.2.1547-r0" \
+    "vim=9.2.1547-r0" \
     "nmap-doc=7.992-r0" \
     "nmap=7.992-r0" \
     "pstree-doc=2.40-r2" \
