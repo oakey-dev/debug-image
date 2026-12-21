@@ -42,8 +42,8 @@ RUN apk update && apk add --no-cache \
     "inxi=3.3.39.1-r0" \
     "iotop-doc=0.6-r15" \
     "iotop=0.6-r15" \
-    "iperf3-doc=3.22.1-r0" \
-    "iperf3=3.22.1-r0" \
+    "iperf3-doc=3.22.2-r0" \
+    "iperf3=3.22.2-r0" \
     "iproute2-doc=7.3.0-r0" \
     "iproute2-ss=7.3.0-r0" \
     "iproute2=7.3.0-r0" \
