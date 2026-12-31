@@ -72,8 +72,8 @@ RUN apk update && apk add --no-cache \
     "rsync=3.5.2-r1" \
     "tcpdump-doc=4.99.7-r0" \
     "tcpdump=4.99.7-r0" \
-    "tmux-doc=3.8a-r0" \
-    "tmux=3.8a-r0" \
+    "tmux-doc=3.8b-r0" \
+    "tmux=3.8b-r0" \
     "tree-doc=2.3.2-r0" \
     "tree=2.3.2-r0" \
     "vnstat-doc=2.13-r1" \
